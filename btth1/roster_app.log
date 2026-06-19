@@ -1,0 +1,8 @@
+[2026-06-19 08:04:45,811] - [INFO] - Deposit successful: +20000 VND. Current Balance: 20000
+[2026-06-19 08:04:45,812] - [INFO] - Balance checked. Current Balance: 20000
+[2026-06-19 08:06:38,545] - [INFO] - Deposit successful: +10000 VND. Current Balance: 10000
+[2026-06-19 08:06:38,545] - [INFO] - Balance checked. Current Balance: 10000
+[2026-06-19 08:06:50,197] - [ERROR] - InsufficientBalanceError: Attempted to transfer 987643213 VND with balance 10000 VND.
+[2026-06-19 08:06:50,197] - [INFO] - Balance checked. Current Balance: 10000
+[2026-06-19 08:10:52,511] - [INFO] - Balance checked. Current Balance: 0
+[2026-06-19 08:12:05,761] - [INFO] - System shutdown
